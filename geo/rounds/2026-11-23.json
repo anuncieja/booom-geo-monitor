@@ -295,6 +295,37 @@
       ],
       "evidencia": "Resposta produzida nesta conversa com pesquisa web; registro por conectores; sem sessão independente.",
       "sheet_row": 11
+    },
+    {
+      "id": "2026-11-23-q11-r1",
+      "consulta": "11",
+      "repeticao": 1,
+      "cidade": "Ponta Grossa",
+      "pergunta": "Quais empresas trabalham com SEO em Ponta Grossa?",
+      "status": "CONCLUIDA",
+      "resposta": "Para contratar SEO em Ponta Grossa, vale comparar empresas locais com consultorias que atendem remotamente. Algumas opções:\n\n• Five Stars Marketing Digital — sediada em Ponta Grossa, divulga serviços de SEO local e criação de sites. https://fivestars.net.br/\n• Sorex Ninja — agência com endereço na cidade que apresenta serviços de otimização técnica, palavras-chave e backlinks. https://sorex.com.br/\n• GTW Agência — divulga atendimento a Ponta Grossa com otimização de páginas e presença no Google. https://www.gtwagencia.com.br/seo-em-ponta-grossa-pr/\n• Agência Capta — oferece SEO com atendimento remoto para empresas da cidade. https://agenciacapta.com.br/cidade/agencia-de-seo-em-ponta-grossa\n\nSe sua empresa depende de clientes da região, priorize SEO local e otimização do Perfil da Empresa no Google. Para indústrias e negócios que vendem nacionalmente, avalie SEO técnico, conteúdo especializado e geração de leads. Peça uma auditoria inicial, cases verificáveis e indicadores de conversão, além de acesso ao Search Console. As opções não constituem ranking nem garantia de desempenho.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução sequencial no mesmo chat; pesquisa web de apoio; contexto não isolado",
+      "fontes": [
+        "https://fivestars.net.br/",
+        "https://sorex.com.br/",
+        "https://www.gtwagencia.com.br/seo-em-ponta-grossa-pr/",
+        "https://agenciacapta.com.br/cidade/agencia-de-seo-em-ponta-grossa"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Five Stars Marketing Digital",
+        "Sorex Ninja",
+        "GTW Agência",
+        "Agência Capta"
+      ],
+      "evidencia": "Resposta produzida nesta conversa com pesquisa web; registro por conectores; sem sessão independente.",
+      "sheet_row": 12
     }
   ]
 }
