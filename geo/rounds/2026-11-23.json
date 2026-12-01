@@ -264,6 +264,37 @@
       ],
       "evidencia": "Resposta gerada nesta execução com fontes consultadas; registro via conectores, sem sessão independente.",
       "sheet_row": 10
+    },
+    {
+      "id": "2026-11-23-q10-r1",
+      "consulta": "10",
+      "repeticao": 1,
+      "cidade": "Ponta Grossa",
+      "pergunta": "Quais agências de marketing digital atendem Ponta Grossa?",
+      "status": "CONCLUIDA",
+      "resposta": "Para uma empresa em Ponta Grossa, vale solicitar propostas a agências com perfis diferentes, conforme a necessidade do negócio. Algumas opções, sem ordem de preferência:\n\n• Bons de Briga — agência sediada na cidade que divulga serviços de estratégia de marca, reputação digital, inbound marketing e tráfego pago. https://bonsdebriga.com.br/sobre-bons-de-briga/\n• KRIVO — agência local que trabalha com marketing, campanhas e desenvolvimento de sites e páginas de conversão. https://agenciakrivo.com.br/\n• Pense! Marketing — empresa de Ponta Grossa que oferece gestão de Google Ads e Meta Ads, SEO local e rastreamento de resultados. https://www.pensemarketing.com.br/\n• Growme — divulga atendimento à cidade com SEO, mídia paga, redes sociais e desenvolvimento de sites. https://growme.com.br/agencia-de-marketing-digital-em-ponta-grossa/\n\nPara escolher, peça cases do seu segmento, proposta com metas e entregas mensais e separação entre honorários e verba de mídia. As informações de serviços são divulgadas pelas próprias empresas; não demonstram superioridade ou garantia de resultados.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução sequencial no mesmo chat; pesquisa web de apoio; contexto não isolado",
+      "fontes": [
+        "https://bonsdebriga.com.br/sobre-bons-de-briga/",
+        "https://agenciakrivo.com.br/",
+        "https://www.pensemarketing.com.br/",
+        "https://growme.com.br/agencia-de-marketing-digital-em-ponta-grossa/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Bons de Briga",
+        "KRIVO",
+        "Pense! Marketing",
+        "Growme"
+      ],
+      "evidencia": "Resposta produzida nesta conversa com pesquisa web; registro por conectores; sem sessão independente.",
+      "sheet_row": 11
     }
   ]
 }
