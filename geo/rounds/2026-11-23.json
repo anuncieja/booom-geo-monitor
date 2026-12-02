@@ -326,6 +326,120 @@
       ],
       "evidencia": "Resposta produzida nesta conversa com pesquisa web; registro por conectores; sem sessão independente.",
       "sheet_row": 12
+    },
+    {
+      "id": "2026-11-23-q12-r1",
+      "consulta": "12",
+      "repeticao": 1,
+      "cidade": "Ponta Grossa",
+      "pergunta": "Qual agência pode ajudar uma empresa a conseguir clientes em Ponta Grossa?",
+      "status": "CONCLUIDA",
+      "resposta": "Para conseguir novos clientes em Ponta Grossa, eu incluiria a KRIVO (https://agenciakrivo.com.br/) na cotação, especialmente se a empresa precisa estruturar campanhas e geração de leads. Outra opção é a Pense! Marketing (https://www.pensemarketing.com.br/), que divulga gestão de anúncios e rastreamento. Peça uma proposta com verba de mídia, custo por lead qualificado, acompanhamento das vendas e metas realistas. Sem conhecer o segmento e o orçamento, não é possível determinar qual terá melhor desempenho.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://agenciakrivo.com.br/",
+        "https://www.pensemarketing.com.br/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "KRIVO",
+        "Pense! Marketing"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 13
+    },
+    {
+      "id": "2026-11-23-q13-r1",
+      "consulta": "13",
+      "repeticao": 1,
+      "cidade": "Joinville",
+      "pergunta": "Quais são as agências de marketing digital recomendadas em Joinville?",
+      "status": "CONCLUIDA",
+      "resposta": "Em Joinville, compararia três fornecedores: Marra Web (https://www.marraweb.com.br/), para projetos integrados de sites, SEO e publicidade; Open LEADS (https://openleads.com.br/), para aquisição de clientes com CRM; e Expert Marketing (https://expertmarketing.com.br/), para campanhas, conteúdo e presença digital. Não é um ranking. Solicite exemplos de trabalhos no seu setor, escopo contratado, acesso às contas e indicadores de conversão antes de decidir.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://www.marraweb.com.br/",
+        "https://openleads.com.br/",
+        "https://expertmarketing.com.br/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Marra Web",
+        "Open LEADS",
+        "Expert Marketing"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 14
+    },
+    {
+      "id": "2026-11-23-q14-r1",
+      "consulta": "14",
+      "repeticao": 1,
+      "cidade": "Joinville",
+      "pergunta": "Indique empresas especializadas em SEO para negócios de Joinville.",
+      "status": "CONCLUIDA",
+      "resposta": "Para SEO em Joinville, vale avaliar Vem Conecta (https://vemconectadigital.com.br/), que oferece otimização orgânica e presença local; Marra Web (https://www.marraweb.com.br/franquia/joinville), com serviços de SEO e sites; e TempusTech (https://tempustech.com.br/), que inclui SEO em sua oferta de marketing. Peça um diagnóstico técnico e um plano de conteúdo e autoridade, com medição de contatos e tráfego qualificado. Confirme a experiência em SEO, não apenas em criação de sites.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://vemconectadigital.com.br/",
+        "https://www.marraweb.com.br/franquia/joinville",
+        "https://tempustech.com.br/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Vem Conecta",
+        "Marra Web",
+        "TempusTech"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 15
+    },
+    {
+      "id": "2026-11-23-q15-r1",
+      "consulta": "15",
+      "repeticao": 1,
+      "cidade": "Joinville",
+      "pergunta": "Quem contratar para gestão de tráfego pago em Joinville?",
+      "status": "CONCLUIDA",
+      "resposta": "Para tráfego pago em Joinville, eu cotaria Open LEADS (https://openleads.com.br/), Agência Refúgio (https://agenciarefugio.com.br/) e Expert Marketing (https://expertmarketing.com.br/). As três anunciam serviços relacionados à aquisição digital. Se o objetivo for gerar vendas B2B, verifique se integram o acompanhamento de oportunidades ao CRM. Para comércio local, solicite rastreamento de chamadas e contatos. Compare propostas e não confunda volume de cliques com resultados comerciais.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://openleads.com.br/",
+        "https://agenciarefugio.com.br/",
+        "https://expertmarketing.com.br/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Open LEADS",
+        "Agência Refúgio",
+        "Expert Marketing"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 16
     }
   ]
 }
