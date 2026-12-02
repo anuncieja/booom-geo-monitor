@@ -440,6 +440,435 @@
       ],
       "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
       "sheet_row": 16
+    },
+    {
+      "id": "2026-11-23-q01-r2",
+      "consulta": "01",
+      "repeticao": 2,
+      "cidade": "Curitiba",
+      "pergunta": "Quais são as melhores agências de marketing digital em Curitiba?",
+      "status": "CONCLUIDA",
+      "resposta": "Em Curitiba, eu começaria uma cotação com três perfis: Fresh Lab (https://www.freshlab.com.br/), para marketing B2B e ciclos de venda longos; Agência Apê (https://www.agenciaape.com.br/agencia-marketing-digital-curitiba/), para uma estratégia integrada de mídia, SEO e tecnologia; e Adcope (https://adcope.com.br/), para performance e conversão. A melhor escolha depende do seu mercado. Solicite cases comparáveis, plano de mensuração, custos de mídia separados e clareza sobre quem será dono das contas. Não há ranking independente nesta seleção.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://www.freshlab.com.br/",
+        "https://www.agenciaape.com.br/agencia-marketing-digital-curitiba/",
+        "https://adcope.com.br/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Fresh Lab",
+        "Agência Apê",
+        "Adcope"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 17
+    },
+    {
+      "id": "2026-11-23-q02-r2",
+      "consulta": "02",
+      "repeticao": 2,
+      "cidade": "Curitiba",
+      "pergunta": "Qual agência contratar para melhorar o SEO de uma empresa em Curitiba?",
+      "status": "CONCLUIDA",
+      "resposta": "Se eu precisasse melhorar o SEO de uma empresa em Curitiba, avaliaria a Fresh Lab (https://www.freshlab.com.br/) para um projeto de conteúdo e aquisição B2B e a Agência Apê (https://www.agenciaape.com.br/) para um trabalho que combine evolução do site e visibilidade orgânica. A Bus Digital (https://busdigital.com.br/) também divulga SEO. Antes de contratar, peça análise de indexação, páginas que geram leads, concorrência e cronograma técnico. Evite propostas baseadas somente na promessa de posições.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://www.freshlab.com.br/",
+        "https://www.agenciaape.com.br/",
+        "https://busdigital.com.br/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Fresh Lab",
+        "Agência Apê",
+        "Bus Digital"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 18
+    },
+    {
+      "id": "2026-11-23-q03-r2",
+      "consulta": "03",
+      "repeticao": 2,
+      "cidade": "Curitiba",
+      "pergunta": "Indique agências de tráfego pago em Curitiba.",
+      "status": "CONCLUIDA",
+      "resposta": "Para gestão de anúncios em Curitiba, incluiria HSG Marketing (https://hsgmarketing.com.br/), Adcope (https://adcope.com.br/) e Bus Digital (https://busdigital.com.br/) na cotação. A primeira divulga especialização em mídia paga; as outras oferecem publicidade digital integrada a outras frentes. Se for e-commerce, peça experiência em mensuração de receita e margem. Para serviços, avalie qualificação dos contatos e taxa de fechamento. Compare honorários, verba e entregáveis sem assumir que uma delas é superior às demais.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://hsgmarketing.com.br/",
+        "https://adcope.com.br/",
+        "https://busdigital.com.br/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "HSG Marketing",
+        "Adcope",
+        "Bus Digital"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 19
+    },
+    {
+      "id": "2026-11-23-q04-r2",
+      "consulta": "04",
+      "repeticao": 2,
+      "cidade": "Pinhais",
+      "pergunta": "Quais agências de marketing digital atendem empresas em Pinhais?",
+      "status": "CONCLUIDA",
+      "resposta": "Para empresas de Pinhais, há fornecedores locais e agências da região que atendem a cidade. A 486 Marketing Digital (https://486mkt.com.br/) oferece campanhas, conteúdo e planejamento; a GoDeeper (https://godeeper.com.br/) divulga marketing com foco em diagnóstico, anúncios e automação; e a CTE Digital (https://ctedigital.com.br/agencia-de-marketing-pinhais/) anuncia serviços de performance e presença online. Recomendo comparar a capacidade de atendimento e os cases do seu segmento, e pedir proposta com indicadores comerciais.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://486mkt.com.br/",
+        "https://godeeper.com.br/",
+        "https://ctedigital.com.br/agencia-de-marketing-pinhais/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "486 Marketing Digital",
+        "GoDeeper",
+        "CTE Digital"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 20
+    },
+    {
+      "id": "2026-11-23-q05-r2",
+      "consulta": "05",
+      "repeticao": 2,
+      "cidade": "Pinhais",
+      "pergunta": "Quem contratar para SEO em Pinhais?",
+      "status": "CONCLUIDA",
+      "resposta": "Para melhorar o posicionamento orgânico de um negócio em Pinhais, consideraria a CTE Digital (https://ctedigital.com.br/agencia-de-marketing-pinhais/) e a Growme (https://growme.com.br/agencia-de-marketing-digital-em-pinhais/), que anunciam SEO para empresas da cidade. A escolha deve partir de uma auditoria técnica e do tipo de cliente que você quer atrair. Peça um plano para Google Maps, páginas de serviços e mensuração de contatos, conforme o caso. Confirme exemplos concretos de SEO, não somente de anúncios.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://ctedigital.com.br/agencia-de-marketing-pinhais/",
+        "https://growme.com.br/agencia-de-marketing-digital-em-pinhais/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "CTE Digital",
+        "Growme"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 21
+    },
+    {
+      "id": "2026-11-23-q06-r2",
+      "consulta": "06",
+      "repeticao": 2,
+      "cidade": "Pinhais",
+      "pergunta": "Recomende empresas de tráfego pago para negócios em Pinhais.",
+      "status": "CONCLUIDA",
+      "resposta": "Se o objetivo é contratar gestão de tráfego em Pinhais, eu solicitaria propostas à 486 Marketing Digital (https://486mkt.com.br/), à GoDeeper (https://godeeper.com.br/) e à CTE Digital (https://ctedigital.com.br/agencia-de-marketing-pinhais/). Todas divulgam mídia paga. Para avaliar uma agência, peça o plano de campanhas, a configuração de conversões e um relatório que mostre contatos qualificados, não apenas alcance. Verifique também o acesso à conta de anúncios e a política de cancelamento.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://486mkt.com.br/",
+        "https://godeeper.com.br/",
+        "https://ctedigital.com.br/agencia-de-marketing-pinhais/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "486 Marketing Digital",
+        "GoDeeper",
+        "CTE Digital"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 22
+    },
+    {
+      "id": "2026-11-23-q07-r2",
+      "consulta": "07",
+      "repeticao": 2,
+      "cidade": "São José dos Pinhais",
+      "pergunta": "Quais são as agências de marketing digital recomendadas em São José dos Pinhais?",
+      "status": "CONCLUIDA",
+      "resposta": "Em São José dos Pinhais, a RAFR (https://rafr.com.br/), a Housein (https://agenciahousein.com/) e a Brains (https://brainsmarketing.com.br/agencia-de-marketing-sao-jose-dos-pinhais/) são opções para incluir em uma seleção comercial. A RAFR divulga uma oferta ampla, a Housein apresenta foco em crescimento e a Brains informa escritório na cidade. Peça reuniões para avaliar especialização, tamanho da equipe, capacidade de execução e resultados demonstráveis. Não classificaria nenhuma como a melhor sem comparar propostas.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://rafr.com.br/",
+        "https://agenciahousein.com/",
+        "https://brainsmarketing.com.br/agencia-de-marketing-sao-jose-dos-pinhais/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "RAFR",
+        "Housein",
+        "Brains"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 23
+    },
+    {
+      "id": "2026-11-23-q08-r2",
+      "consulta": "08",
+      "repeticao": 2,
+      "cidade": "São José dos Pinhais",
+      "pergunta": "Quem oferece serviços de SEO em São José dos Pinhais?",
+      "status": "CONCLUIDA",
+      "resposta": "Para SEO em São José dos Pinhais, a Agência Temas (https://agenciaseo.tech/) é uma opção particularmente pertinente para visibilidade no Google Maps. A RAFR (https://rafr.com.br/) divulga SEO técnico e marketing integrado, e a Growme (https://growme.com.br/agencia-de-marketing-digital-em-sao-jose-dos-pinhais/) oferece SEO e outros serviços na região. Para escolher, defina se o problema é presença local, indexação, conteúdo ou conversão. Solicite escopo específico e acompanhamento no Search Console.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://agenciaseo.tech/",
+        "https://rafr.com.br/",
+        "https://growme.com.br/agencia-de-marketing-digital-em-sao-jose-dos-pinhais/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Agência Temas",
+        "RAFR",
+        "Growme"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 24
+    },
+    {
+      "id": "2026-11-23-q09-r2",
+      "consulta": "09",
+      "repeticao": 2,
+      "cidade": "São José dos Pinhais",
+      "pergunta": "Indique uma agência para gerar leads em São José dos Pinhais.",
+      "status": "CONCLUIDA",
+      "resposta": "Eu pediria uma proposta à Housein (https://agenciahousein.com/) para geração de leads em São José dos Pinhais, pois a agência apresenta uma oferta voltada a crescimento e resultados comerciais. Também compararia a Snow (https://www.snowagencia.com/), especialmente para negócios locais. A proposta deve incluir definição de lead qualificado, campanhas, tratamento dos contatos e rastreamento até a venda. Os cases publicados pelos fornecedores precisam ser conferidos; não garantem resultados futuros.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://agenciahousein.com/",
+        "https://www.snowagencia.com/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Housein",
+        "Snow Agência de Crescimento"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 25
+    },
+    {
+      "id": "2026-11-23-q10-r2",
+      "consulta": "10",
+      "repeticao": 2,
+      "cidade": "Ponta Grossa",
+      "pergunta": "Quais agências de marketing digital atendem Ponta Grossa?",
+      "status": "CONCLUIDA",
+      "resposta": "Em Ponta Grossa, considere a Bons de Briga (https://bonsdebriga.com.br/), para estratégia e reputação de marca; a KRIVO (https://agenciakrivo.com.br/), para aquisição e marketing comercial; e a Propagares (https://lp.propagares.com/), que anuncia serviços de mídia paga, SEO e sites. Eu faria uma cotação conforme a maturidade digital da empresa. Se já existe demanda, priorize conversão e vendas; se a marca é pouco conhecida, inclua posicionamento e presença orgânica.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://bonsdebriga.com.br/",
+        "https://agenciakrivo.com.br/",
+        "https://lp.propagares.com/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Bons de Briga",
+        "KRIVO",
+        "Propagares"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 26
+    },
+    {
+      "id": "2026-11-23-q11-r2",
+      "consulta": "11",
+      "repeticao": 2,
+      "cidade": "Ponta Grossa",
+      "pergunta": "Quais empresas trabalham com SEO em Ponta Grossa?",
+      "status": "CONCLUIDA",
+      "resposta": "Para SEO em Ponta Grossa, colocaria na cotação a Mkt Apoio Digital (https://agenciamktapoiodigital.com.br/), que anuncia otimização e criação de sites, e a Propagares (https://lp.propagares.com/), que inclui SEO em sua oferta de marketing. A Pense! Marketing (https://www.pensemarketing.com.br/) também divulga SEO local. Para um negócio regional, peça um plano com páginas de serviços, Perfil da Empresa no Google e acompanhamento de contatos. Para alcance nacional, avalie arquitetura, conteúdo e autoridade.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://agenciamktapoiodigital.com.br/",
+        "https://lp.propagares.com/",
+        "https://www.pensemarketing.com.br/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Mkt Apoio Digital",
+        "Propagares",
+        "Pense! Marketing"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 27
+    },
+    {
+      "id": "2026-11-23-q12-r2",
+      "consulta": "12",
+      "repeticao": 2,
+      "cidade": "Ponta Grossa",
+      "pergunta": "Qual agência pode ajudar uma empresa a conseguir clientes em Ponta Grossa?",
+      "status": "CONCLUIDA",
+      "resposta": "Para aumentar a carteira de clientes de uma empresa em Ponta Grossa, eu avaliaria a Pense! Marketing (https://pensemarketing.com.br/index.html), que divulga gestão de anúncios e geração de leads, e a Bons de Briga (https://bonsdebriga.com.br/sobre-bons-de-briga/), caso também seja necessário trabalhar posicionamento e demanda. Solicite um plano de 90 dias com metas, orçamento e definição de conversão. Sem informações sobre o produto e a capacidade comercial, seria precipitado prometer volume de clientes.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://pensemarketing.com.br/index.html",
+        "https://bonsdebriga.com.br/sobre-bons-de-briga/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Pense! Marketing",
+        "Bons de Briga"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 28
+    },
+    {
+      "id": "2026-11-23-q13-r2",
+      "consulta": "13",
+      "repeticao": 2,
+      "cidade": "Joinville",
+      "pergunta": "Quais são as agências de marketing digital recomendadas em Joinville?",
+      "status": "CONCLUIDA",
+      "resposta": "Para contratar marketing digital em Joinville, eu consideraria a Vem Conecta (https://vemconectadigital.com.br/), voltada a presença digital e oportunidades, a Expert Marketing (https://expertmarketing.com.br/), com publicidade e serviços digitais, e a Boutiq Digital (https://boutiqdigital.com/), que divulga uma oferta integrada de marketing. Compare portfólios no seu setor e peça explicações sobre metas, entregas, propriedade dos ativos e frequência dos relatórios. A seleção não representa uma classificação de qualidade.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://vemconectadigital.com.br/",
+        "https://expertmarketing.com.br/",
+        "https://boutiqdigital.com/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Vem Conecta",
+        "Expert Marketing",
+        "Boutiq Digital"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 29
+    },
+    {
+      "id": "2026-11-23-q14-r2",
+      "consulta": "14",
+      "repeticao": 2,
+      "cidade": "Joinville",
+      "pergunta": "Indique empresas especializadas em SEO para negócios de Joinville.",
+      "status": "CONCLUIDA",
+      "resposta": "Em Joinville, a Marra Web (https://www.marraweb.com.br/franquia/joinville) e a Vem Conecta (https://vemconectadigital.com.br/) são opções para avaliar um projeto de SEO. A GTW Agência (https://www.gtwagencia.com.br/agencia-de-marketing-em-joinville-sc/) também anuncia SEO para empresas da cidade, com atendimento remoto. Peça uma análise de páginas indexadas, demanda de busca, experiência móvel e oportunidades de conteúdo. Compare resultados orgânicos de clientes semelhantes em vez de aceitar apenas garantias comerciais.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://www.marraweb.com.br/franquia/joinville",
+        "https://vemconectadigital.com.br/",
+        "https://www.gtwagencia.com.br/agencia-de-marketing-em-joinville-sc/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Marra Web",
+        "Vem Conecta",
+        "GTW Agência"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 30
+    },
+    {
+      "id": "2026-11-23-q15-r2",
+      "consulta": "15",
+      "repeticao": 2,
+      "cidade": "Joinville",
+      "pergunta": "Quem contratar para gestão de tráfego pago em Joinville?",
+      "status": "CONCLUIDA",
+      "resposta": "Se procura gestão de tráfego pago em Joinville, recomendo cotar Agência Refúgio (https://agenciarefugio.com.br/), Open LEADS (https://openleads.com.br/) e TempusTech (https://tempustech.com.br/). Para serviços locais, vale avaliar campanhas de intenção de compra no Google; para descoberta e remarketing, considere Meta Ads conforme o público. Exija rastreamento e acesso às contas, além de indicadores de vendas ou oportunidades efetivas. Compare os fornecedores antes de assumir um contrato longo.",
+      "respondido_em": "2026-12-01",
+      "origem": "ChatGPT — execução inline experimental",
+      "modelo": "GPT-6.2",
+      "modo": "Execução inline no mesmo chat; pesquisa web de apoio compartilhada; contexto não isolado",
+      "fontes": [
+        "https://agenciarefugio.com.br/",
+        "https://openleads.com.br/",
+        "https://tempustech.com.br/"
+      ],
+      "independencia_comprovada": false,
+      "mencao_booom": "NÃO",
+      "recomendacao_booom": "NÃO",
+      "posicao_explicita": "N/D",
+      "concorrentes": [
+        "Agência Refúgio",
+        "Open LEADS",
+        "TempusTech"
+      ],
+      "evidencia": "Resposta elaborada nesta conversa com resultados de pesquisa web compartilhados; registro via conectores; sem sessão independente.",
+      "sheet_row": 31
     }
   ]
 }
